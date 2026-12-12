@@ -1,0 +1,9 @@
+/*
+!/.gitignore
+!/.nojekyll
+!/CV/
+!/Papers/
+/CV/*
+/Papers/*
+!/CV/*.pdf
+!/Papers/*.pdf
